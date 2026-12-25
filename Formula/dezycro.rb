@@ -5,12 +5,12 @@
 class Dezycro < Formula
   desc "Dezycro for AI coding agents"
   homepage "https://dezycro.ai"
-  version "3.36.4"
+  version "3.37.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Dezycro/cli-releases/releases/download/v3.36.4/dezycro_3.36.4_darwin_amd64.tar.gz"
-      sha256 "afbbe39f6cb09b0db72d49bbedd76dd473f8061d24e17a3e24023d47c965bc81"
+      url "https://github.com/Dezycro/cli-releases/releases/download/v3.37.0/dezycro_3.37.0_darwin_amd64.tar.gz"
+      sha256 "561ccba1b60100d0bdd4133605b8a7dcd65e4f7a2a1228c6fc24b0cba35ac47c"
 
       define_method(:install) do
         libexec.install "dezycro", "skills", "prompts", "hooks", ".claude-plugin", ".dezycro-package"
@@ -18,8 +18,8 @@ class Dezycro < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Dezycro/cli-releases/releases/download/v3.36.4/dezycro_3.36.4_darwin_arm64.tar.gz"
-      sha256 "b69624cb7fc9454719ddf00d8221100d7dd944878163ff6a6cad9a009613fbfc"
+      url "https://github.com/Dezycro/cli-releases/releases/download/v3.37.0/dezycro_3.37.0_darwin_arm64.tar.gz"
+      sha256 "f589187c74fa4516477e118094e2d6795404701f8a7fba34ccfe9e02971133c3"
 
       define_method(:install) do
         libexec.install "dezycro", "skills", "prompts", "hooks", ".claude-plugin", ".dezycro-package"
@@ -30,16 +30,16 @@ class Dezycro < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Dezycro/cli-releases/releases/download/v3.36.4/dezycro_3.36.4_linux_amd64.tar.gz"
-      sha256 "8bb0003feaefe7abb2644a59a41a468442c73fb9d936bfde73bd1c28e0ecb7b4"
+      url "https://github.com/Dezycro/cli-releases/releases/download/v3.37.0/dezycro_3.37.0_linux_amd64.tar.gz"
+      sha256 "e1ee1d514ba17c7c18b2ab153f6355af61328635ce0c90d10b8d748af8db677d"
       define_method(:install) do
         libexec.install "dezycro", "skills", "prompts", "hooks", ".claude-plugin", ".dezycro-package"
         bin.write_exec_script libexec/"dezycro"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Dezycro/cli-releases/releases/download/v3.36.4/dezycro_3.36.4_linux_arm64.tar.gz"
-      sha256 "caf5432c270cb844187f47f75c357ce93297eddfcec8086e7aba5e9da45cd662"
+      url "https://github.com/Dezycro/cli-releases/releases/download/v3.37.0/dezycro_3.37.0_linux_arm64.tar.gz"
+      sha256 "975d5b747f1f5b74cc9abddcd5cef5bb6015ece5553c48c2cc689556a3d616cf"
       define_method(:install) do
         libexec.install "dezycro", "skills", "prompts", "hooks", ".claude-plugin", ".dezycro-package"
         bin.write_exec_script libexec/"dezycro"
